@@ -1,0 +1,15 @@
+C:\dev\Estudos\GestaoTarefas\src\GestaoTarefas.Application\bin\Debug\net10.0\GestaoTarefas.Application.deps.json
+C:\dev\Estudos\GestaoTarefas\src\GestaoTarefas.Application\bin\Debug\net10.0\GestaoTarefas.Application.dll
+C:\dev\Estudos\GestaoTarefas\src\GestaoTarefas.Application\bin\Debug\net10.0\GestaoTarefas.Application.pdb
+C:\dev\Estudos\GestaoTarefas\src\GestaoTarefas.Application\bin\Debug\net10.0\GestaoTarefas.Domain.dll
+C:\dev\Estudos\GestaoTarefas\src\GestaoTarefas.Application\bin\Debug\net10.0\GestaoTarefas.Domain.pdb
+C:\dev\Estudos\GestaoTarefas\src\GestaoTarefas.Application\obj\Debug\net10.0\GestaoTarefas.Application.csproj.AssemblyReference.cache
+C:\dev\Estudos\GestaoTarefas\src\GestaoTarefas.Application\obj\Debug\net10.0\GestaoTarefas.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\Estudos\GestaoTarefas\src\GestaoTarefas.Application\obj\Debug\net10.0\GestaoTarefas.Application.AssemblyInfoInputs.cache
+C:\dev\Estudos\GestaoTarefas\src\GestaoTarefas.Application\obj\Debug\net10.0\GestaoTarefas.Application.AssemblyInfo.cs
+C:\dev\Estudos\GestaoTarefas\src\GestaoTarefas.Application\obj\Debug\net10.0\GestaoTarefas.Application.csproj.CoreCompileInputs.cache
+C:\dev\Estudos\GestaoTarefas\src\GestaoTarefas.Application\obj\Debug\net10.0\GestaoTa.A4E0F50C.Up2Date
+C:\dev\Estudos\GestaoTarefas\src\GestaoTarefas.Application\obj\Debug\net10.0\GestaoTarefas.Application.dll
+C:\dev\Estudos\GestaoTarefas\src\GestaoTarefas.Application\obj\Debug\net10.0\refint\GestaoTarefas.Application.dll
+C:\dev\Estudos\GestaoTarefas\src\GestaoTarefas.Application\obj\Debug\net10.0\GestaoTarefas.Application.pdb
+C:\dev\Estudos\GestaoTarefas\src\GestaoTarefas.Application\obj\Debug\net10.0\ref\GestaoTarefas.Application.dll

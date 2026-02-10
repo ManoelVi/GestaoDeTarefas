@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GestaoTarefas.API/GestaoTarefas.API.csproj" />
+    <Project Path="src/GestaoTarefas.Application/GestaoTarefas.Application.csproj" />
+    <Project Path="src/GestaoTarefas.Domain/GestaoTarefas.Domain.csproj" />
+    <Project Path="src/GestaoTarefas.Infrastructure/GestaoTarefas.Infrastructure.csproj" />
+  </Folder>
+</Solution>
